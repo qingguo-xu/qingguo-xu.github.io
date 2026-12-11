@@ -1,129 +1,135 @@
-
 <html>
-<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-	<meta http-equiv="Content-Language" content="en-us">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="Content-Language" content="en-us">
+    <title>Video Super Resoltuion(VSR)</title>
+    <style type="text/css">
+    </style>
+    <style>
+      .video-container {
+        position: relative;
+        width: 100%;
+        max-width: 800px;  /* optional: limit maximum size */
+        margin: auto;      /* optional: center the video */
+      }
 
-	<title>Video Super Resoltuion(VSR)</title>
-	<style type="text/css"></style>
-	<style>
-    .video-container {
-      position: relative;
-      width: 100%;
-      max-width: 800px;  /* optional: limit maximum size */
-      margin: auto;      /* optional: center the video */
-    }
-
-    .video-container video {
-      width: 100%;
-      height: auto;  /* keeps aspect ratio */
-      border-radius: 8px; /* optional: rounded corners */
-    }
-  	</style>
-
-
-
-</head>
-
-<body>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
-<table align="center" border="1" width="60%" style="border-width: 0px" height="472">
-	<!-- MSTableType="nolayout" -->
-	<tbody><tr>
-		<td style="border-style: none; border-width: medium" align="center" height="38" colspan="2">
-		<font face="Arial" size="6" color="#376092">Video Super Resoltuion(VSR)</font></td>
-	</tr>
-	
-	
-	<tr>
-		<td style="border-style: none; border-width: medium" align="center" height="21">&nbsp;<p align="left">
-		<font size="5" color="#376092"><b>Project Description</b></font></p></td>
-	</tr>
-	<tr>
-		<td style="border-style: none; border-width: medium" align="center " height="182" colspan="2">
-		<p align="left">&nbsp;</p><p align="left" style="line-height: 150%; margin-top: 0; margin-bottom: 0">
-		<font face="Century">
-		We have many Intellectual Properties (IPs) of old TV shows and movies. We want to improve the visual quality of those old videos. We prepared <high res, low res> paired data as training dataset. We trained a video to video diffusion model based on CogVideoX. Based on the output results, the model works well on those old videos. The videos become more clear and less noirse. We can see more details for some scenes.
-
-		<br><br>Since the project is for commercial use, I choose a few clips and demo here. 
-		</font>
-		</p>
-	
-		</td>
-	</tr>
-	<tr style="height: 30.65pt">
-
-</tr>
-
-	
-<tr>
-		<td style="border-style: none; border-width: medium" align="center" height="21">&nbsp;<p align="left">
-		<font size="5" color="#376092"><b>Video demo</b></font></p></td>
-</tr>
-
-<tr>
-	<td style="border-style: none; border-width: medium" align="middle"> Original videos</td>
-	<td style="border-style: none; border-width: medium" align="middle"> Improved videos</td>
-</tr>
-
-<tr>
-	<td style="border-style: none; border-width: medium" align="left" >
-		<video width="480" height="352" controls loop muted poster="./video/xi_you_ji_2mins-0003.png">
-		<source src="./video/xi_you_ji_2mins.mp4" type="video/mp4">
-		Sorry, your browser doesn’t support embedded videos.
-		</video>
-	</td>
-
-	<td style="border-style: none; border-width: medium" align="left" >
-		<video width="480" height="352" controls loop muted poster="./video/xi_you_ji_2mins_enhanced-0002.png">
-		<source src="./video/xi_you_ji_2mins_enhanced.mp4" type="video/mp4">
-		Sorry, your browser doesn’t support embedded videos.
-		</video>
-	</td>
-</tr>
-<tr></tr>
-<tr>
-	<td style="border-style: none; border-width: medium" align="left" >
-		<video width="480" height="352" controls loop muted poster="./video/vsr_original_1-0004.png">
-		<source src="./video/vsr_original_1.mp4" type="video/mp4">
-		Sorry, your browser doesn’t support embedded videos.
-		</video>
-	</td>
-
-	<td style="border-style: none; border-width: medium" align="left" >
-		<video width="480" height="352" controls loop muted poster="./video/vsr_original_1_enhanced-0005.png">
-		<source src="./video/vsr_original_1_enhanced.mp4" type="video/mp4">
-		Sorry, your browser doesn’t support embedded videos.
-		</video>
-	</td>
-</tr>
-
-<tr></tr>
-<tr>
-	<td style="border-style: none; border-width: medium" align="left" >
-		<video width="480" height="352" controls loop muted poster="./video/shui_hu_zhuan_2mins-0007.png">
-		<source src="./video/shui_hu_zhuan_2mins.mp4" type="video/mp4">
-		Sorry, your browser doesn’t support embedded videos.
-		</video>
-	</td>
-
-	<td style="border-style: none; border-width: medium" align="left" >
-		<video width="480" height="352" controls loop muted poster="./video/shui_hu_zhuan_2mins_enhanced-0006.png">
-		<source src="./video/shui_hu_zhuan_2mins_enhanced.mp4" type="video/mp4">
-		Sorry, your browser doesn’t support embedded videos.
-		</video>
-	</td>
-</tr>
-
-</tbody></table>
-
-<p class="MsoNormal"><span lang="EN-US">&nbsp;</span></p>
-<hr style="height:1px;border:none;border-top:1px solid #555555;">
-<center>
-<div id="jnkc">6/18/2017, 6:30:12 PM</div>
-<div align="center">
-<script align="center">setInterval("jnkc.innerHTML=new Date().toLocaleString();",1000);
-
-</script></div></center>
-
-</body></html>
+      .video-container video {
+        width: 100%;
+        height: auto;  /* keeps aspect ratio */
+        border-radius: 8px; /* optional: rounded corners */
+      }
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style id="qx-project-theme">
+      :root { color-scheme: dark; --bg:#0b0d10; --surface:#15191e; --ink:#edf4f7; --muted:#a9bdcb; --line:#30383f; --accent:#60c9bd; }
+      html, body { background:var(--bg); color:var(--ink); }
+      body { font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; margin:0; padding:0 24px 32px; }
+      font[face] { font-family:inherit !important; }
+      font[color], [style*="color: #376092"], a, a:visited { color:var(--accent) !important; }
+      a:hover { text-decoration:underline; }
+      font[size="6"] { font-size:clamp(28px,4vw,43px); font-weight:700; line-height:1.2; letter-spacing:-.7px; }
+      font[size="5"] { font-size:24px; font-weight:650; }
+      font[size="3"] { font-size:16px; }
+      h2 { color:var(--accent); }
+      body > table { width:100%; max-width:1320px; margin-inline:auto; }
+      td { min-width:0; }
+      img, video { max-width:100%; height:auto; border-radius:8px; }
+      iframe { max-width:100%; border-radius:8px; }
+      hr { border-color:var(--line) !important; }
+      #jnkc { color:var(--muted); font-size:13px; }
+      @media(max-width:700px){body{padding-inline:14px;} body > table {table-layout:fixed;} td {overflow-wrap:anywhere;} iframe{width:100%;height:auto;aspect-ratio:16/9;} .sites-embed{max-width:100%;}}
+    </style>
+  </head>
+  <body>
+    <p>&nbsp;</p>
+    <p>&nbsp;</p>
+    <table align="center" border="1" width="60%" style="border-width: 0px" height="472">
+      <!-- MSTableType="nolayout" -->
+      <tbody>
+        <tr>
+          <td style="border-style: none; border-width: medium" align="center" height="38" colspan="2"><font face="Arial" size="6" color="#376092">Video Super Resoltuion(VSR)</font></td>
+        </tr>
+        <tr>
+          <td style="border-style: none; border-width: medium" align="center" height="21">
+            &nbsp;
+            <p align="left"><font size="5" color="#376092"><b>Project Description</b></font></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-style: none; border-width: medium" align="center " height="182" colspan="2">
+            <p align="left">&nbsp;</p>
+            <p align="left" style="line-height: 150%; margin-top: 0; margin-bottom: 0"><font face="Century"> We have many Intellectual Properties (IPs) of old TV shows and movies. We want to improve the visual quality of those old videos. We prepared <high res, low res> paired data as training dataset. We trained a video to video diffusion model based on CogVideoX. Based on the output results, the model works well on those old videos. The videos become more clear and less noirse. We can see more details for some scenes. <br><br>Since the project is for commercial use, I choose a few clips and demo here. </font></p>
+          </td>
+        </tr>
+        <tr style="height: 30.65pt">
+        </tr>
+        <tr>
+          <td style="border-style: none; border-width: medium" align="center" height="21">
+            &nbsp;
+            <p align="left"><font size="5" color="#376092"><b>Video demo</b></font></p>
+          </td>
+        </tr>
+        <tr>
+          <td style="border-style: none; border-width: medium" align="middle">Original videos</td>
+          <td style="border-style: none; border-width: medium" align="middle">Improved videos</td>
+        </tr>
+        <tr>
+          <td style="border-style: none; border-width: medium" align="left" >
+            <video width="480" height="352" controls loop muted poster="./video/xi_you_ji_2mins-0003.png">
+              <source src="./video/xi_you_ji_2mins.mp4" type="video/mp4">
+              Sorry, your browser doesn’t support embedded videos.
+            </video>
+          </td>
+          <td style="border-style: none; border-width: medium" align="left" >
+            <video width="480" height="352" controls loop muted poster="./video/xi_you_ji_2mins_enhanced-0002.png">
+              <source src="./video/xi_you_ji_2mins_enhanced.mp4" type="video/mp4">
+              Sorry, your browser doesn’t support embedded videos.
+            </video>
+          </td>
+        </tr>
+        <tr>
+        </tr>
+        <tr>
+          <td style="border-style: none; border-width: medium" align="left" >
+            <video width="480" height="352" controls loop muted poster="./video/vsr_original_1-0004.png">
+              <source src="./video/vsr_original_1.mp4" type="video/mp4">
+              Sorry, your browser doesn’t support embedded videos.
+            </video>
+          </td>
+          <td style="border-style: none; border-width: medium" align="left" >
+            <video width="480" height="352" controls loop muted poster="./video/vsr_original_1_enhanced-0005.png">
+              <source src="./video/vsr_original_1_enhanced.mp4" type="video/mp4">
+              Sorry, your browser doesn’t support embedded videos.
+            </video>
+          </td>
+        </tr>
+        <tr>
+        </tr>
+        <tr>
+          <td style="border-style: none; border-width: medium" align="left" >
+            <video width="480" height="352" controls loop muted poster="./video/shui_hu_zhuan_2mins-0007.png">
+              <source src="./video/shui_hu_zhuan_2mins.mp4" type="video/mp4">
+              Sorry, your browser doesn’t support embedded videos.
+            </video>
+          </td>
+          <td style="border-style: none; border-width: medium" align="left" >
+            <video width="480" height="352" controls loop muted poster="./video/shui_hu_zhuan_2mins_enhanced-0006.png">
+              <source src="./video/shui_hu_zhuan_2mins_enhanced.mp4" type="video/mp4">
+              Sorry, your browser doesn’t support embedded videos.
+            </video>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="MsoNormal"><span lang="EN-US">&nbsp;</span></p>
+    <hr style="height:1px;border:none;border-top:1px solid #555555;">
+    <center>
+      <div id="jnkc">6/18/2017, 6:30:12 PM</div>
+      <div align="center">
+        <script align="center">
+          setInterval("jnkc.innerHTML=new Date().toLocaleString();",1000);
+        </script>
+      </div>
+    </center>
+  </body>
+</html>
